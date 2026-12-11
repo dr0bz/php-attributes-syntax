@@ -22,7 +22,7 @@ syn match phpAttributeFQDN /[\\a-zA-Z_-]\{-}::class/me=e-5 containedin=phpAttrib
 syn keyword phpAttributeKeyword new containedin=phpAttributeBlock nextgroup=phpAttributeInitClassName skipwhite
 syn match phpAttributeInitClassName /[\\a-zA-Z_-]\{-}(/he=e-1 containedin=phpAttributeBlock
 
-syn region phpAttributeBlock start="#\[" end=")\?]\?)\?]" containedin=phpRegion
+syn region phpAttributeBlock start="#\[" end="\w]\|)]" containedin=phpRegion
 
 
 hi def link phpAttributeKeyword       Keyword
